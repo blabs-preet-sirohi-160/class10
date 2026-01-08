@@ -1,0 +1,51 @@
+id,question,topic,difficulty,marks,question_type,word_count,char_count,has_prove,has_find,has_define,has_explain,has_express,is_mcq
+1,Define the Fundamental Theorem of Arithmetic.,Fundamental Theorem of Arithmetic,1,1,short,6,45,0,0,1,0,0,0
+2,What is a composite number? Give two examples.,Fundamental Theorem of Arithmetic,1,1,short,8,46,0,0,1,0,0,0
+3,What is a prime number? Give three examples.,Fundamental Theorem of Arithmetic,1,1,short,8,44,0,0,1,0,0,0
+4,Express 140 as a product of its prime factors.,Prime Factorization,1,2,numerical,9,46,0,0,0,0,1,0
+5,Express 156 as a product of its prime factors.,Prime Factorization,1,2,numerical,9,46,0,0,0,0,1,0
+6,Express 3825 as a product of its prime factors.,Prime Factorization,2,2,numerical,9,47,0,0,0,0,1,0
+7,Express 5005 as a product of its prime factors.,Prime Factorization,2,2,numerical,9,47,0,0,0,0,1,0
+8,Define an irrational number with example.,Irrational Numbers,1,1,short,6,41,0,0,1,0,0,0
+9,Give two examples of irrational numbers.,Irrational Numbers,1,1,short,6,40,0,0,0,0,0,0
+10,Find the LCM and HCF of 26 and 91 and verify that LCM × HCF = product of the two numbers.,HCF and LCM,2,3,numerical,21,89,0,1,0,0,0,0
+11,Find the LCM and HCF of 510 and 92 and verify that LCM × HCF = product of the two numbers.,HCF and LCM,2,3,numerical,21,90,0,1,0,0,0,0
+12,"Find the HCF of 96 and 404 by the prime factorisation method. Hence, find their LCM.",HCF and LCM,2,3,numerical,16,84,0,1,0,0,0,0
+13,"Given that HCF(306, 657) = 9, find LCM(306, 657).",HCF and LCM,2,2,numerical,9,49,0,1,0,0,0,0
+14,"If HCF(a, b) = 12 and a × b = 1800, find LCM(a, b).",HCF and LCM,2,2,numerical,14,51,0,1,0,0,0,0
+15,"The HCF of two numbers is 23 and their LCM is 1449. If one number is 161, find the other.",HCF and LCM,3,3,numerical,20,89,0,1,0,0,0,0
+16,"Explain why HCF(a, b) × LCM(a, b) = a × b for any two positive integers a and b.",HCF and LCM,3,3,long,19,80,0,0,0,1,0,0
+17,Check whether 6^n can end with the digit 0 for any natural number n.,Applications of FTA,3,3,long,14,68,0,0,0,0,0,0
+18,Check whether 4^n can end with the digit 0 for any natural number n.,Applications of FTA,3,3,long,14,68,0,0,0,0,0,0
+19,Explain why 7 × 11 × 13 + 13 is a composite number.,Applications of FTA,2,2,short,13,51,0,0,0,1,0,0
+20,Explain why 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 is a composite number.,Applications of FTA,2,2,short,21,64,0,0,0,1,0,0
+21,"There is a circular path around a sports field. Sonia takes 18 minutes to drive one round, while Ravi takes 12 minutes. After how many minutes will they meet again at the starting point?",HCF and LCM Word Problems,3,4,long,34,186,0,0,0,0,0,0
+22,"Three bells toll at intervals of 9, 12, 15 minutes respectively. If they start tolling together, after what time will they next toll together?",HCF and LCM Word Problems,3,3,numerical,24,142,0,0,0,0,0,0
+23,Find the largest number which divides 245 and 1029 leaving remainder 5 in each case.,HCF and LCM Word Problems,3,3,numerical,15,84,0,1,0,0,0,0
+24,Two tankers contain 850 litres and 680 litres of petrol. Find the maximum capacity of a container which can measure both.,HCF and LCM Word Problems,2,3,numerical,21,121,0,1,0,0,0,0
+25,Prove that √2 is irrational.,Irrational Numbers,3,4,long,5,28,1,0,0,0,0,0
+26,Prove that √3 is irrational.,Irrational Numbers,3,4,long,5,28,1,0,0,0,0,0
+27,Prove that √5 is irrational.,Irrational Numbers,3,4,long,5,28,1,0,0,0,0,0
+28,Prove that 3 + 2√5 is irrational.,Irrational Numbers,3,4,long,7,33,1,0,0,0,0,0
+29,Show that 5 - √3 is irrational.,Irrational Numbers,3,3,long,7,31,1,0,0,0,0,0
+30,Show that 3√2 is irrational.,Irrational Numbers,3,3,long,5,28,1,0,0,0,0,0
+31,Prove that 1/√2 is irrational.,Irrational Numbers,3,3,long,5,30,1,0,0,0,0,0
+32,"State Theorem 1.2: If p is a prime and p divides a², then p divides a.",Theorems,1,1,short,16,70,0,0,1,0,0,0
+33,What is meant by co-prime numbers? Give an example.,Theorems,1,1,short,9,51,0,0,1,0,0,0
+34,What is the HCF of two consecutive natural numbers? Justify.,HCF and LCM,2,2,short,10,60,0,0,1,1,0,0
+35,"If two positive integers a and b are written as a = x³y² and b = xy³, find HCF(a,b) and LCM(a,b).",HCF and LCM,3,3,numerical,21,97,0,1,0,0,0,0
+36,The HCF of 96 and 404 is: (a) 4 (b) 2 (c) 8 (d) 12,HCF and LCM,1,1,MCQ,15,50,0,0,0,0,0,1
+37,"If HCF(a,b)=12 and a×b=1800, then LCM(a,b) is: (a) 3600 (b) 900 (c) 150 (d) 90",HCF and LCM,2,1,MCQ,15,78,0,0,0,0,0,1
+38,The least number divisible by all numbers from 1 to 10 is: (a) 10 (b) 100 (c) 504 (d) 2520,HCF and LCM,2,1,MCQ,20,90,0,0,0,0,0,1
+39,"For integer m, every even integer is of the form: (a) m (b) m+1 (c) 2m (d) 2m+1",Fundamental Theorem of Arithmetic,1,1,MCQ,18,79,0,0,0,0,0,1
+40,√2 is: (a) rational (b) irrational (c) natural (d) whole number,Irrational Numbers,1,1,MCQ,11,63,0,0,0,0,0,1
+41,Express 32760 as a product of its prime factors.,Prime Factorization,2,2,numerical,9,48,0,0,0,0,1,0
+42,"Find the smallest 5-digit number divisible by 18, 24 and 32.",HCF and LCM Word Problems,3,4,numerical,11,60,0,1,0,0,0,0
+43,Can two numbers have 18 as their HCF and 380 as their LCM? Give reasons.,HCF and LCM,3,2,short,15,72,0,0,0,0,0,0
+44,Is 0.101001000100001... rational or irrational? Give reason.,Irrational Numbers,2,2,short,7,60,0,0,0,0,0,0
+45,HCF of two consecutive natural numbers is: (a) 0 (b) 1 (c) 2 (d) non-existent,HCF and LCM,1,1,MCQ,15,77,0,0,0,0,0,1
+46,An army contingent of 616 members marches with a band of 32. What is the maximum number of columns?,HCF and LCM Word Problems,3,3,numerical,19,99,0,0,1,0,0,0
+47,What can you say about the sum of a rational and an irrational number?,Irrational Numbers,2,2,short,14,70,0,0,0,0,0,0
+48,State whether 1 is prime or composite. Justify.,Fundamental Theorem of Arithmetic,1,2,short,8,47,0,0,1,1,0,0
+49,Why is the Fundamental Theorem of Arithmetic called 'fundamental'?,Fundamental Theorem of Arithmetic,2,2,short,9,66,0,0,0,1,0,0
+50,Prove that √7 is irrational.,Irrational Numbers,3,4,long,5,28,1,0,0,0,0,0
